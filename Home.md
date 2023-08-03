@@ -1,1 +1,1 @@
-[Offline installations]
+[Offline installations](offline-installations)

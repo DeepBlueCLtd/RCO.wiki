@@ -1,1 +1,1 @@
-[Pending]
+[Offline installations]

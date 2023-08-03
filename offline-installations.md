@@ -14,7 +14,7 @@
 
 3. **Zip the Project:**
 
-   - Zip up the **dist** folder containing the built project. This zipped file will be used for deployment.
+   - Zip up the **dist** folder along with **server.mjs** containing the built project. This zipped file will be used for deployment.
 
 4. **Transfer to Target Device:**
 
@@ -26,17 +26,17 @@
 
 6. **Extract the Project:**
 
-   - On the target device, open the folder where you transferred the zipped **dist** folder.
+   - On the target device, open the folder where you transferred the zipped folder.
 
-   - Extract the contents of the zipped file to obtain the **dist** folder.
+   - Extract the contents of the zipped file to obtain the **dist** folder and **server.mjs** file.
 
 7. **Run the Server:**
 
    - Open the command prompt or terminal on the target device.
 
-   - Navigate to the **dist** folder path.
+   - Navigate to the extracted folder path.
 
-   - Run the server by executing the command: `npm run serve`. This will initiate the server, and it will start running on port 8080.
+   - Run the server by executing the command: `node server.mjs`. This will initiate the server, and it will start running on port `8080`.
 
 8. **Access the RCO Project:**
 

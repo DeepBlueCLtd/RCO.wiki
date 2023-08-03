@@ -15,8 +15,8 @@
 
 6. **Open Command Prompt:** In the file path of the RCO project folder, open the command prompt. You can achieve this by navigating to the folder in File Explorer and typing "cmd" in the address bar or by holding the Shift key and right-clicking within the folder to select "Open command window here" or "Open PowerShell window here."
 
-7. **Run the Server:** Inside the command prompt, type the command "npm run serve" and press Enter. This will initiate the server, and it will start running on port 8080.
+7. **Run the Server:** Inside the command prompt, type the command `npm run serve` and press Enter. This will initiate the server, and it will start running on port 8080.
 
-8. **Access the RCO Project:** Launch Google Chrome and enter "localhost:8080" in the address bar. Press Enter to access the running RCO project. You should now be able to interact with and explore the RCO application.
+8. **Access the RCO Project:** Launch Google Chrome and enter `localhost:8080` in the address bar. Press Enter to access the running RCO project. You should now be able to interact with and explore the RCO application.
 
 By following these steps, you will successfully set up the RCO project on your local machine, allowing you to work with the application efficiently.

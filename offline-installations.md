@@ -1,22 +1,47 @@
 # Step-by-Step Guide to Setup RCO Project
 
-1. **Copy the Zip Folder:** Obtain the RCO project files by copying the provided zip folder to your local machine.
+1. **Download the RCO Project:**
 
-2. **Extract the Files:** Extract the contents of the zip folder. Inside the extracted folder, you will find three essential items:
-   - Node Installer
-   - Chrome Installer
-   - RCO Project Folder
+   Download the latest version of the RCO project from the repository's homepage onto your internet-connected device.
 
-3. **Install Node.js:** Begin by installing Node.js. Locate the Node Installer and execute it. Follow the instructions presented by the installation wizard to complete the Node.js installation process.
+2. **Prepare the Project:**
 
-4. **Install Google Chrome:** Next, install Google Chrome. Run the Chrome Installer and follow the installation wizard's prompts to install the Chrome browser on your system.
+   - Open the downloaded folder and navigate to the root directory of the RCO project.
 
-5. **Open the RCO Project Folder:** Navigate to the RCO project folder that was extracted earlier.
+   - Run `yarn install` to install the project dependencies.
 
-6. **Open Command Prompt:** In the file path of the RCO project folder, open the command prompt. You can achieve this by navigating to the folder in File Explorer and typing "cmd" in the address bar or by holding the Shift key and right-clicking within the folder to select "Open command window here" or "Open PowerShell window here."
+   - Run `yarn build` to build the project. This will generate the necessary files in the **dist** folder.
 
-7. **Run the Server:** Inside the command prompt, type the command `npm run serve` and press Enter. This will initiate the server, and it will start running on port 8080.
+3. **Zip the Project:**
 
-8. **Access the RCO Project:** Launch Google Chrome and enter `localhost:8080` in the address bar. Press Enter to access the running RCO project. You should now be able to interact with and explore the RCO application.
+   - Zip up the **dist** folder containing the built project. This zipped file will be used for deployment.
 
-By following these steps, you will successfully set up the RCO project on your local machine, allowing you to work with the application efficiently.
+4. **Transfer to Target Device:**
+
+   Transfer the zipped **dist** folder to the target device where you want to deploy the RCO project.
+
+5. **Install Node.js:**
+
+   Install the specific version of Node.js required for the RCO project on the target device. Visit the official Node.js website (https://nodejs.org) to download and install the `v18` version.
+
+6. **Extract the Project:**
+
+   - On the target device, open the folder where you transferred the zipped **dist** folder.
+
+   - Extract the contents of the zipped file to obtain the **dist** folder.
+
+7. **Run the Server:**
+
+   - Open the command prompt or terminal on the target device.
+
+   - Navigate to the **dist** folder path.
+
+   - Run the server by executing the command: `npm run serve`. This will initiate the server, and it will start running on port 8080.
+
+8. **Access the RCO Project:**
+
+   - Launch a web browser on the target device.
+
+   - Enter `localhost:8080` in the browser's address bar and press Enter. This will access the running RCO project.
+
+By following these steps, you will successfully set up the RCO project on your target device and be able to work with the application efficiently.

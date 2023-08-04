@@ -22,7 +22,7 @@
 
 5. **Install Node.js:**
 
-   Install the specific version of Node.js required for the RCO project on the target device. Visit the official Node.js website (https://nodejs.org) to download and install the `v18` version.
+   Node.js required for the RCO project on the target device. Visit the official [Node.js website](https://nodejs.org) to download and install the `v18` version.
 
 6. **Extract the Project:**
 

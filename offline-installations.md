@@ -1,5 +1,7 @@
 # Step-by-Step Guide to Setup RCO Project
 
+## Prepare offline installation
+
 1. **Download the RCO Project:**
 
    Download the latest version of the RCO project from the repository's homepage onto your internet-connected device.
@@ -15,6 +17,8 @@
 3. **Zip the Project:**
 
    - Zip up the **dist** folder along with **server.mjs** containing the built project. This zipped file will be used for deployment.
+
+## Perform offline installation
 
 4. **Transfer to Target Device:**
 

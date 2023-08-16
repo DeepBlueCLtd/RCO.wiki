@@ -1,1 +1,1 @@
-[Offline installations](offline-installations)
+[Offline installations](offline-installation-(mock-backend))

@@ -47,10 +47,87 @@
 
    - Run the server by executing the command: `npm run dev:soul`. This will initiate the server, and it will start running on port `8000`.
 
-8. **Access the RCO-Soul docs:**
+8. **Verify server running:**
 
    - Launch a web browser on the target device.
 
-   - Enter `localhost:8000/api/docs` in the browser's address bar and press Enter. This will access the swagger documentation.
+   - Enter `http://localhost:8000/api/tables` in the browser's address bar and press Enter. This should give you the following tables list:
+
+```
+{
+  "data": [
+    {
+      "name": "configData"
+    },
+    {
+      "name": "sqlite_sequence"
+    },
+    {
+      "name": "address"
+    },
+    {
+      "name": "catCave"
+    },
+    {
+      "name": "catCode"
+    },
+    {
+      "name": "catHandle"
+    },
+    {
+      "name": "department"
+    },
+    {
+      "name": "itemCave"
+    },
+    {
+      "name": "itemCode"
+    },
+    {
+      "name": "itemHandle"
+    },
+    {
+      "name": "mediaType"
+    },
+    {
+      "name": "organisation"
+    },
+    {
+      "name": "platform"
+    },
+    {
+      "name": "project"
+    },
+    {
+      "name": "protectiveMarking"
+    },
+    {
+      "name": "vaultLocation"
+    },
+    {
+      "name": "vault"
+    },
+    {
+      "name": "destruction"
+    },
+    {
+      "name": "dispatch"
+    },
+    {
+      "name": "batch"
+    },
+    {
+      "name": "user"
+    },
+    {
+      "name": "audit"
+    },
+    {
+      "name": "item"
+    }
+  ]
+}
+```
+
 
 By following these steps, you will successfully set up the backend server required for RCO frontend on your target device and be able to work with the application efficiently.

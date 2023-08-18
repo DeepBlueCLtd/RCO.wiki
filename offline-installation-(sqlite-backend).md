@@ -14,8 +14,8 @@
 
    - Create `.env` file at the root of the project and paste the following lines in it
 
-      - PORT=4000
-      - VITE_API_URL=http://localhost:4000/api/tables
+      - PORT=8000
+      - VITE_API_URL=http://localhost:8000/api/tables
       - EXTENSIONS=/absolute-path-to-extension-directoy
  
 

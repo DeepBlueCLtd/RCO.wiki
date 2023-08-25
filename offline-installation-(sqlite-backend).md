@@ -2,9 +2,9 @@
 
 ## Prepare offline installation
 
-1. **Download the RCO-Soul Project:**
+1. **Download the RCO Project:**
 
-   Download the latest version of the RCO-Soul project from the repository's homepage onto your internet-connected device.
+   Download the latest version of the RCO project from the repository's homepage onto your internet-connected device.
 
 2. **Prepare the Project:**
 
@@ -17,8 +17,8 @@
       - PORT=8000
       - VITE_API_URL=http://localhost:8000/api/tables
       - EXTENSIONS=/absolute-path-to-extension-directoy
+       _(NOTE: provide the absolute path to extension directory)_
  
-
 3. **Zip the Project:**
 
    - Zip up the entire folder. This zipped folder will be used for deployment.
@@ -45,17 +45,20 @@
 
    - Navigate to the extracted folder path.
 
-   - Run the server by executing the command: `npm run dev:soul`. This will initiate the server, and it will start running on port `8000`.
+   - Run the server by executing the command: `npm run serve:soul`. This will initiate the server, and it will start running on port `4000`.
+8. **Run RCO frontend**
+   
+   - Open another command prompt or terminal on the target device while keeping the first one open
 
-8. **Verify server running:**
+   - Navigate to the extracted folder path.
+
+   - Run the server by executing the command: `node server.mjs`. This will initiate the server, and it will start running on port `8080`.
+
+9. **Access the RCO Project:**
 
    - Launch a web browser on the target device.
 
-   - Enter `http://localhost:8000/api/tables` in the browser's address bar and press Enter. This should give you the following tables list:
-
-```
-{"data":[{"name":"configData"},{"name":"sqlite_sequence"},{"name":"address"},{"name":"catCave"},{"name":"catCode"},{"name":"catHandle"},{"name":"department"},{"name":"itemCave"},{"name":"itemCode"},{"name":"itemHandle"},{"name":"mediaType"},{"name":"organisation"},{"name":"platform"},{"name":"project"},{"name":"protectiveMarking"},{"name":"vaultLocation"},{"name":"vault"},{"name":"destruction"},{"name":"dispatch"},{"name":"batch"},{"name":"user"},{"name":"audit"},{"name":"item"}]}
-```
+   - Enter `localhost:8080` in the browser's address bar and press Enter. This will access the running RCO project.
 
 
 By following these steps, you will successfully set up the backend server required for RCO frontend on your target device and be able to work with the application efficiently.

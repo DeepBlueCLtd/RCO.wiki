@@ -13,9 +13,10 @@
    - Run `npm install` to install the project dependencies.
 
    - Create `.env` file at the root of the project and paste the following lines in it
-
       - PORT=4000
       - VITE_API_URL=http://localhost:4000/api/tables
+
+   - Run `yarn build` to build the project. This will generate the necessary files in the `dist` folder.
  
 3. **Zip the Project:**
 

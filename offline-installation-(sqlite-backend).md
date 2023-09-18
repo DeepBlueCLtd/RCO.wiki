@@ -4,7 +4,9 @@
 
 1. **Download the RCO Project:**
 
-   Download the latest version of the RCO project from the repository's homepage onto your internet-connected device.
+   Download the latest version of the RCO project from this repository's homepage onto your internet-connected device that is running the same operating system as the target device.
+
+![download link](https://github.com/DeepBlueCLtd/RCO/assets/1108513/e5326f13-84f3-4c4e-bde1-ae6f66036fe3)
 
 2. **Prepare the Project:**
 

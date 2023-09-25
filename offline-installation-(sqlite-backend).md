@@ -12,7 +12,7 @@
 
    - Open the downloaded folder and navigate to the root directory.
 
-   - Run `npm install` to install the project dependencies.
+   - Run `yarn` to install the project dependencies.
 
    - Create `.env` file at the root of the project and paste the following lines in it
       - VITE_API_URL=http://localhost:8000/api/tables
@@ -45,7 +45,7 @@
 
    - Navigate to the extracted folder path.
 
-   - Run the server by executing the command: `npm run serve:soul`. This will initiate the server, and it will start running on port `8000`.
+   - Run the server by executing the command: `yarn run serve:soul`. This will initiate the server, and it will start running on port `8000`.
 8. **Run RCO frontend**
    
    - Open another command prompt or terminal on the target device while keeping the first one open

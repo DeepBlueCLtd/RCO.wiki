@@ -12,7 +12,7 @@
 
    - Open the downloaded folder and navigate to the root directory.
 
-   - Run `yarn` to install the project dependencies.
+   - Run `yarn install` to install the project dependencies.
 
    - Create `.env` file at the root of the project and paste the following lines in it
       - VITE_API_URL=http://localhost:8000/api/tables

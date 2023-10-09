@@ -42,7 +42,7 @@
 
    - Navigate to the extracted folder path.
 
-   - Run the server by executing the command: `yarn serve:soul`. This will initiate the server, and it will start running on port `8000`.
+   - Run the server by executing the command: `yarn serve`. This will initiate the server, and it will start running on port `8000`.
 
 8. **Access the RCO Project:**
 

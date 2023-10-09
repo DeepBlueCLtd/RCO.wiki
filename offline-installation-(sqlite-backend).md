@@ -45,7 +45,7 @@
 
    - Navigate to the extracted folder path.
 
-   - Run the server by executing the command: `yarn run serve`. This will initiate the server, and it will start running on port `8000`.
+   - Run the server by executing the command: `yarn serve:dev`. This will initiate the server, and it will start running on port `8000`.
 8. **Run RCO frontend**
    
    - Open another command prompt or terminal on the target device while keeping the first one open
